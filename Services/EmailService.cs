@@ -60,7 +60,7 @@ namespace NotifyWebApp.Services
             using var smtp = new SmtpClient();
 
             var security = _settings.EnableSsl
-                ? SecureSocketOptions.StartTls
+                ? SecureSocketOptions.SslOnConnect
                 : SecureSocketOptions.None;
 
             await smtp.ConnectAsync(
