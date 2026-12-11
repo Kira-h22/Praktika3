@@ -17,6 +17,6 @@ namespace NotifyWebApp.Models
         [Required(ErrorMessage = "Введите текст сообщения")]
         public string Message { get; set; } = string.Empty;
 
-        public List<IFormFile> Attachments { get; set; } = new();
+        public List<IFormFile>? Attachments { get; set; } = new();
     }
 }

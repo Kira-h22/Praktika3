@@ -36,7 +36,7 @@ namespace NotifyWebApp.Services
             };
 
             // Добавление файлов к письму
-            foreach (var file in notification.Attachments)
+            foreach (var file in notification.Attachments ?? new List<IFormFile>())
             {
                 if (file.Length > 0)
                 {
