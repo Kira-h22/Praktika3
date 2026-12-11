@@ -10,6 +10,8 @@ builder.Services.Configure<NotifyWebApp.Models.EmailSettings>(
 // Регистрация сервиса отправки писем
 builder.Services.AddScoped<NotifyWebApp.Services.EmailService>();
 
+builder.Services.AddSingleton<NotifyWebApp.Services.NotificationLogService>();
+
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.

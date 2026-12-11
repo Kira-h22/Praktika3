@@ -1,0 +1,59 @@
+﻿@model List<NotifyWebApp.Models.NotificationLog>
+
+@{
+    ViewData["Title"] = "Журнал операций";
+}
+
+<div class="container mt-5">
+    <h2 class="mb-4">Журнал операций</h2>
+
+    <div class="card shadow-sm">
+        <div class="card-body">
+            @if (Model.Count == 0)
+            {
+                <p class="text-muted">Операций пока нет.</p>
+            }
+            else
+            {
+                <div class="table-responsive">
+                    <table class="table table-bordered table-striped">
+                        <thead class="table-primary">
+                            <tr>
+                                <th>Дата и время</th>
+                                <th>Канал</th>
+                                <th>Получатель</th>
+                                <th>Результат</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td>@item.DateTime.ToString("dd.MM.yyyy HH:mm:ss")</td>
+                                    <td>@item.Channel</td>
+                                    <td>@item.Recipient</td>
+                                    <td>
+                                        @if (item.Result == "Успешно")
+                                        {
+                                            <span class="text-success">Успешно</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="text-danger">Ошибка</span>
+                                        }
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+        </div>
+    </div>
+
+    <a asp-controller="Home"
+       asp-action="Index"
+       class="btn btn-primary mt-3">
+        Вернуться к отправке письма
+    </a>
+</div>

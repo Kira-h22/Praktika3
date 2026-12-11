@@ -1,0 +1,20 @@
+[
+  {
+    "DateTime": "2026-12-12T01:47:23.3413678+05:00",
+    "Channel": "Email",
+    "Recipient": "Kira.Khramova@urfu.me",
+    "Result": "\u0423\u0441\u043F\u0435\u0448\u043D\u043E"
+  },
+  {
+    "DateTime": "2026-12-12T01:50:02.7953793+05:00",
+    "Channel": "Email",
+    "Recipient": "Kira.Khramova@urfu.me",
+    "Result": "\u0423\u0441\u043F\u0435\u0448\u043D\u043E"
+  },
+  {
+    "DateTime": "2026-12-12T01:50:22.450488+05:00",
+    "Channel": "Email",
+    "Recipient": "Kira.Khramova@urfu.me",
+    "Result": "\u0423\u0441\u043F\u0435\u0448\u043D\u043E"
+  }
+]
