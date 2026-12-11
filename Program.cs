@@ -3,6 +3,13 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 
+// Регистрация настроек электронной почты
+builder.Services.Configure<NotifyWebApp.Models.EmailSettings>(
+    builder.Configuration.GetSection("EmailSettings"));
+
+// Регистрация сервиса отправки писем
+builder.Services.AddScoped<NotifyWebApp.Services.EmailService>();
+
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
